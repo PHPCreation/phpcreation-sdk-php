@@ -1,3 +1,10 @@
+## [0.1.2](https://github.com/PHPCreation/phpcreation-sdk-php/compare/v0.1.1...0.1.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* change firebase/php-jwt dependency requirement ([f635822](https://github.com/PHPCreation/phpcreation-sdk-php/commit/f635822ae96379d2dcf2c8e8448ebd53ea544c77))
+
 ## [1.0.1](https://github.com/PHPCreation/phpcreation-sdk-php/compare/1.0.0...1.0.1) (2025-05-14)
 
 
